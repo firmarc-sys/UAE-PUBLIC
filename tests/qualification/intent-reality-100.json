@@ -1,0 +1,13 @@
+{
+  "title": "Intent → Reality qualification scope",
+  "classification": "public-summary",
+  "targetCases": 100,
+  "includes": {
+    "launchCritical": 58,
+    "expansion": 40,
+    "optionalCosmology": 2
+  },
+  "matchedBenchmarkScenarios": 8,
+  "status": "target-not-certified",
+  "note": "Individual member examples, implementation mappings and internal evidence are not included. This summary does not authorize or dispatch a workflow."
+}
